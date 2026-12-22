@@ -1,0 +1,53 @@
+min-players: 1
+max-players: 14
+map-name: "Arene KubePlaza"
+healths-limited: false
+healths-limit: 1
+timer-launch: 5
+timer-jump: 12
+timer-end: 8
+
+scoreboard:
+  title: "§8- §b§lDé à Coudre §8-"
+  footer:
+    enabled: true
+    content: "§eKubePlaza"
+
+locations:
+  waiting-room:
+    ==: org.bukkit.Location
+    world: deacoudre
+    x: 0.5
+    y: 92.0
+    z: 16.5
+    pitch: 15.0
+    yaw: 180.0
+  jump:
+    ==: org.bukkit.Location
+    world: deacoudre
+    x: 0.5
+    y: 88.0
+    z: -9.5
+    pitch: 25.0
+    yaw: 0.0
+  end:
+    ==: org.bukkit.Location
+    world: deacoudre
+    x: 0.5
+    y: 92.0
+    z: 16.5
+    pitch: 15.0
+    yaw: 180.0
+  pool:
+    '1':
+      ==: org.bukkit.Location
+      world: deacoudre
+      x: -6
+      y: 62
+      z: -6
+    '2':
+      ==: org.bukkit.Location
+      world: deacoudre
+      x: 6
+      y: 62
+      z: 6

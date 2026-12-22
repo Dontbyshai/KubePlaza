@@ -1,0 +1,18 @@
+# Serveur téléchargé via ./scripts/setup.sh
+server/
+*.tar.gz
+*.zip
+
+# Builds Maven
+plugins-src/*/target/
+*.jar
+
+# Logs & données sensibles éventuelles
+logs/
+crash-reports/
+ops.json
+usercache.json
+banned-ips.json
+banned-players.json
+whitelist.json
+.DS_Store

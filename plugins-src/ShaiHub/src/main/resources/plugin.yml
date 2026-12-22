@@ -1,0 +1,13 @@
+name: ShaiHub
+version: 4.1.0
+main: fr.shai.hub.ShaiHubPlugin
+description: Lobby Nature HiveMC Hub v4.1 - Auto-leave /lobby, Vrai Jump Hub, Hotbar unifiee, Gadgets fun
+commands:
+  lobby:
+    description: Quitte la partie en cours et retourne au Lobby
+    aliases: [hub, spawn]
+  jump:
+    description: Commencer ou quitter le vrai Jump du Lobby
+    aliases: [parkour]
+  bw_gui:
+    description: Ouvrir le menu BedWars

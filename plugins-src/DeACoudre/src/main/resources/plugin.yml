@@ -1,0 +1,14 @@
+name: DeACoudre
+authors: [ Jielos, ShaiMiniJeux ]
+description: Mini-jeu De a Coudre adapte multi-mondes
+version: '${project.version}'
+main: fr.jielos.deacoudre.Main
+
+commands:
+  dac:
+    description: Rejoindre, quitter ou lancer le De a Coudre
+    aliases: [deacoudre]
+    usage: /dac [join|leave|start]
+  forcestart:
+    description: Force le demarrage de la partie de De a Coudre
+    usage: /forcestart

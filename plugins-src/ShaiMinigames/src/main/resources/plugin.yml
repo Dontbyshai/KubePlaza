@@ -1,0 +1,36 @@
+name: ShaiMinigames
+version: 3.3.0
+main: fr.shai.minigames.ShaiMinigamesPlugin
+softdepend: [BedWars1058, ZNPCsPlus]
+description: Mini-jeux v3.2 (SkyWars TNT+Briquet, BedWars NPC humains ZNPCsPlus, Dropper, Mineral Contest, Loup-Garou, The Bridge, Duels, PvP FFA)
+commands:
+  sw:
+    description: SkyWars 1v1/2v2 Oriental et Classique Spire
+    aliases: [skywars]
+  dropper:
+    description: The Dropper course de 5 maps
+    aliases: [drop, gravity]
+  lg:
+    description: Loup-Garou sur Mineville (solo + choix roles)
+    aliases: [loupgarou, werewolf]
+  mineral:
+    description: Mineral Contest Chateau 2500x2500
+    aliases: [mc, minage, mineralcontest]
+  base:
+    description: Retour a sa base en Mineral Contest
+    aliases: [tpbase, chezsoi]
+  duel:
+    description: Duels 1v1 / 2v2
+    aliases: [duels, 1v1]
+  bridge:
+    description: The Bridge Mister Cheesy
+    aliases: [thebridge]
+  pvp:
+    description: PvP FFA
+    aliases: [ffa]
+  treino:
+    description: Entrainement Pont
+    aliases: [bridgepractice, pont]
+  edit:
+    description: Mode edition libre des maps pour OP
+    aliases: [build]
